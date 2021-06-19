@@ -1,10 +1,14 @@
 Welcome to the Grip_Foundation_Task-2_June-2021 wiki!
 
+<html>
+<body>
+<img src="Screenshot 2021-06-19 at 1.12.14 PM.png">
+</body>
+</html>
 
 
-
-import numpy as np
-import cv2 as cv
+ import numpy as np
+ import cv2 as cv
 
 
 def click_event(event, x, y, flag, param):
